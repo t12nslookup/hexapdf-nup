@@ -3,7 +3,7 @@ GEM
   specs:
     base64 (0.3.0)
     cmdparse (3.0.7)
-    geom2d (0.4.1)
+    geom2d (0.5.0)
     hexapdf (1.11.2)
       cmdparse (~> 3.0, >= 3.0.3)
       geom2d (~> 0.4, >= 0.4.1)
